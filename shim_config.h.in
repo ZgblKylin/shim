@@ -1,0 +1,15 @@
+#ifndef SHIM_CONFIG_H
+#define SHIM_CONFIG_H
+
+#include <windows.h>
+#include <tchar.h>
+
+static constexpr const _TCHAR* shim_name = _T("@SHIM_NAME@");
+static constexpr const _TCHAR* shim_target = _T("@SHIM_TARGET@");
+static constexpr const size_t shim_args_count = @SHIM_ARGS_COUNT@;
+static constexpr const _TCHAR* shim_args[] = {
+  @SHIM_ARG_LIST@
+  nullptr
+};
+
+#endif  // SHIM_CONFIG_H

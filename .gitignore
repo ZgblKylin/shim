@@ -1,3 +1,5 @@
+shim_config.h
+
 # IDE and build
 .vscode/*
 build/*
